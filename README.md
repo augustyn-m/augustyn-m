@@ -2,7 +2,7 @@
 
 Software engineer and security researcher from Poland. I build and audit web applications, with a focus on secure software and AI systems.
 
-I run [synframe.eu](https://synframe.eu) - secure AI software.
+I build secure AI software and perform security audits at [synframe.eu](https://synframe.eu).
 
 **Workflow**
 - [dirhaven](https://github.com/augustyn-m/dirhaven) - open projects in tmux from a fuzzy picker, with per-project windows and panes
